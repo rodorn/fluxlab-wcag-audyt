@@ -1,6 +1,6 @@
 # Audyt dostepnosci WCAG 2.2 (axe + raport)
 
-> Darmowy audyt strony w przeglądarce: [fluxlab.pl/audyt-strony](https://fluxlab.pl/audyt-strony?utm_source=github&utm_campaign=fluxlab-wcag-audyt)
+> Darmowy audyt strony w przeglądarce: [fluxlab.pl/raport-dostepnosci-wcag](https://fluxlab.pl/raport-dostepnosci-wcag)
 
 Produktyzowane narzedzie do automatycznego audytu dostepnosci cyfrowej stron WWW pod katem
 WCAG 2.2 (poziom A i AA), normy EN 301 549 oraz zgodnosci z Europejskim Aktem o Dostepnosci
